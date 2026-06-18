@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FirePulse | Our Team</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+:root{
+--gold:#ffe066;
+--orange:#ff9f1c;
+--dark:#2f2935;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#7a1d1d,#d85c4a);
+color:white;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+}
+
+/*HEADER*/
+header{
+position:fixed;
+top:0;
+width:100%;
+background:linear-gradient(90deg,#3b0a0a,#b12a1a,#ff5a00,#ffb300);
+box-shadow:0 6px 25px rgba(255,120,0,0.25);
+z-index:1000;
+}
+
+/*NAVBAR*/
+.navbar{
+max-width:1400px;
+margin:auto;
+padding:18px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/*FIRE LOGO*/
+.logo{
+font-family:'Oswald',sans-serif;
+font-size:2rem;
+font-weight:800;
+letter-spacing:2px;
+text-transform:uppercase;
+
+background:linear-gradient(90deg,#fff176,#ffd000,#ff9f1c,#ff4d00);
+background-size:300% 300%;
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+text-shadow:0 0 8px rgba(255,220,100,0.9),
+0 0 18px rgba(255,160,0,0.7);
+
+animation:fireMove 3s linear infinite,flicker 1.6s ease-in-out infinite;
+}
+
+@keyframes fireMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+@keyframes flicker{
+0%{opacity:1;}
+50%{opacity:0.95;}
+100%{opacity:1;}
+}
+
+/*NAV LINKS*/
+.nav-links{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+.nav-links a{
+color:#fff7d6;
+text-decoration:none;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#ffd000;
+text-shadow:0 0 10px rgba(255,200,0,0.5);
+}
+
+/*TEAM SECTION*/
+.team{
+padding:140px 30px 60px;
+max-width:1200px;
+margin:auto;
+flex:1;
+}
+
+.team h1{
+text-align:center;
+font-size:3.5rem;
+font-family:'Oswald',sans-serif;
+color:var(--gold);
+margin-bottom:40px;
+}
+
+/*GRID*/
+.team-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+/*MEMBER CARD*/
+.member{
+background:var(--dark);
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:.3s;
+box-shadow:0 6px 15px rgba(0,0,0,0.25);
+border-top:3px solid rgba(255,159,28,0.5);
+}
+
+.member:hover{
+transform:translateY(-8px);
+box-shadow:0 12px 25px rgba(0,0,0,0.4);
+}
+
+.member img{
+width:150px;
+height:150px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+border:4px solid var(--gold);
+}
+
+.member h3{
+color:var(--gold);
+margin-bottom:5px;
+}
+
+.member p{
+color:#fff3c4;
+font-size:0.95rem;
+}
+
+/*FOOTER*/
+footer{
+background:#2f2935;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+
+<div class="logo">FirePulse</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="team.html">Team</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="team">
+
+<h1>Meet Our Team</h1>
+
+<div class="team-grid">
+
+<div class="member">
+<img src="instructor1.jpg" alt="Instructor">
+<h3>John Doe</h3>
+<p>Chief Fire Instructor</p>
+</div>
+
+<div class="member">
+<img src="instructor2.jpg" alt="Instructor">
+<h3>John Doe</h3>
+<p>Rescue Specialist</p>
+</div>
+
+<div class="member">
+<img src="instructor3.jpg" alt="Instructor">
+<h3>John Doe</h3>
+<p>Wildland Fire Trainer</p>
+</div>
+
+<div class="member">
+<img src="instructor4.jpg" alt="Instructor">
+<h3>John Doe</h3>
+<p>Hazmat Instructor</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 FirePulse | Courage • Strength • Service</p>
+</footer>
+
+</body>
+</html>

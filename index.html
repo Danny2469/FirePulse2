@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FirePulse | Home</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+:root{
+--fire-red:#ff4d00;
+--dark-red:#7a1a1a;
+--dark:#2f2935;
+--gold:#ffe066;
+--orange:#ff9f1c;
+--white:#ffffff;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+min-height:100vh;
+background:linear-gradient(135deg,#7a1d1d,#d85c4a);
+color:white;
+display:flex;
+flex-direction:column;
+}
+
+/*Navbar*/
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+
+/*Firebannerupgrade*/
+background:linear-gradient(90deg,#3b0a0a,#b12a1a,#ff5a00,#ffb300);
+backdrop-filter:blur(10px);
+z-index:1000;
+box-shadow:0 6px 25px rgba(255,120,0,0.25);
+border-bottom:2px solid rgba(255,200,80,0.3);
+}
+
+.navbar{
+max-width:1400px;
+margin:auto;
+padding:18px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/*FirePulse Logo*/
+.logo{
+font-family:'Oswald',sans-serif;
+font-size:2rem;
+font-weight:800;
+letter-spacing:2px;
+text-transform:uppercase;
+
+/*Yellowflamecore*/
+background:linear-gradient(90deg,#fff176,#ffd000,#ff9f1c,#ff4d00);
+background-size:300% 300%;
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+text-shadow:0 0 8px rgba(255,220,100,0.9),
+0 0 18px rgba(255,160,0,0.7),
+0 0 30px rgba(255,90,0,0.5);
+
+animation:fireMove 3s linear infinite,flicker 1.6s ease-in-out infinite;
+}
+
+@keyframes fireMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+@keyframes flicker{
+0%{opacity:1;transform:scale(1);}
+25%{opacity:0.92;}
+50%{opacity:1.05;transform:scale(1.02);}
+75%{opacity:0.95;}
+100%{opacity:1;}
+}
+
+/*Nav links*/
+.nav-links{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#fff7d6;
+font-weight:500;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#ffd000;
+text-shadow:0 0 10px rgba(255,200,0,0.6);
+}
+
+/*Hero*/
+.hero{
+padding-top:120px;
+padding-bottom:60px;
+flex:1;
+}
+
+.hero-container{
+max-width:1200px;
+margin:auto;
+padding:40px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:70px;
+flex-wrap:wrap;
+}
+
+.logo-card{
+background:#3a2430;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.35);
+transition:.3s;
+}
+
+.logo-card:hover{
+transform:translateY(-8px);
+}
+
+.logo-card img{
+width:260px;
+display:block;
+}
+
+.hero-text{
+max-width:550px;
+}
+
+.hero-text h1{
+font-family:'Oswald',sans-serif;
+font-size:4rem;
+color:var(--gold);
+text-transform:uppercase;
+line-height:1;
+margin-bottom:15px;
+}
+
+.hero-text h2{
+font-size:1.7rem;
+margin-bottom:15px;
+}
+
+.hero-text p{
+line-height:1.8;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 32px;
+border-radius:50px;
+background:var(--orange);
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 20px rgba(255,159,28,0.4);
+}
+
+/*Cards*/
+.preview-section{
+max-width:1400px;
+margin:auto;
+width:100%;
+padding:20px 30px 50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:var(--dark);
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:.3s;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 12px 25px rgba(0,0,0,0.35);
+}
+
+.card h3{
+color:var(--gold);
+font-family:'Oswald',sans-serif;
+text-transform:uppercase;
+margin-bottom:12px;
+}
+
+.card p{
+font-size:0.95rem;
+margin-bottom:20px;
+}
+
+.card a{
+text-decoration:none;
+color:var(--orange);
+font-weight:600;
+}
+
+.card a:hover{
+color:var(--gold);
+}
+
+/*Mission*/
+.mission{
+max-width:1200px;
+margin:auto;
+padding:60px 30px;
+text-align:center;
+}
+
+.mission h2{
+font-family:'Oswald',sans-serif;
+font-size:2.5rem;
+color:var(--gold);
+margin-bottom:20px;
+}
+
+.mission p{
+max-width:850px;
+margin:auto;
+line-height:1.9;
+}
+
+/*Footer*/
+footer{
+background:rgba(47,41,53,0.95);
+text-align:center;
+padding:20px;
+margin-top:auto;
+}
+
+footer p{
+font-size:0.95rem;
+}
+
+/*Responsive*/
+@media(max-width:900px){
+
+.hero-text h1{
+font-size:3rem;
+}
+
+.navbar{
+flex-direction:column;
+gap:15px;
+}
+
+.nav-links{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero-container{
+text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+
+<div class="logo">FirePulse</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="team.html">Team</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-container">
+
+<div class="logo-card">
+<img src="firepulse_logo.png" alt="FirePulse Logo">
+</div>
+
+<div class="hero-text">
+<h1>Train Like A Firefighter</h1>
+<h2>Professional Fire & Rescue Training</h2>
+
+<p>
+Welcome to FirePulse Training. We are dedicated to building the strength, skill, and courage needed to protect lives and serve communities. Our certified programs prepare firefighters for real-world emergencies through practical, hands-on training.
+</p>
+
+<a href="courses.html" class="btn">Explore Courses</a>
+</div>
+
+</div>
+
+</section>
+
+<section class="preview-section">
+
+<div class="cards">
+
+<div class="card">
+<h3>About Us</h3>
+<p>Learn about our mission to build firefighters with discipline, courage and excellence.</p>
+<a href="about.html">Read More →</a>
+</div>
+
+<div class="card">
+<h3>Courses</h3>
+<p>From basic fire response to advanced rescue operations, we've got you covered.</p>
+<a href="courses.html">View Courses →</a>
+</div>
+
+<div class="card">
+<h3>Team</h3>
+<p>Meet our team of experienced instructors and rescue professionals.</p>
+<a href="team.html">Meet The Team →</a>
+</div>
+
+<div class="card">
+<h3>Gallery</h3>
+<p>View our training sessions, live drills and community outreach programs.</p>
+<a href="gallery.html">View Gallery →</a>
+</div>
+
+<div class="card">
+<h3>Contact</h3>
+<p>Have questions or want to enrol? Get in touch with our training department today.</p>
+<a href="contact.html">Contact Us →</a>
+</div>
+
+</div>
+
+</section>
+
+<section class="mission">
+
+<h2>Why Choose FirePulse?</h2>
+
+<p>
+FirePulse combines modern firefighting techniques, experienced instructors, and practical training environments to create confident firefighters prepared for real-world incidents. Our focus is not only on technical skills but also on teamwork, leadership, fitness, and safety.
+</p>
+
+</section>
+
+<footer>
+<p>© 2025 FirePulse | Courage • Strength • Service</p>
+</footer>
+
+</body>
+</html>
